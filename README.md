@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/riya18riya/Leetcode/tree/master/0048-rotate-image) |
 | [0053-maximum-subarray](https://github.com/riya18riya/Leetcode/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/riya18riya/Leetcode/tree/master/0054-spiral-matrix) |
+| [0056-merge-intervals](https://github.com/riya18riya/Leetcode/tree/master/0056-merge-intervals) |
 | [0064-minimum-path-sum](https://github.com/riya18riya/Leetcode/tree/master/0064-minimum-path-sum) |
 | [0073-set-matrix-zeroes](https://github.com/riya18riya/Leetcode/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/riya18riya/Leetcode/tree/master/0074-search-a-2d-matrix) |
@@ -96,6 +97,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0015-3sum](https://github.com/riya18riya/Leetcode/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/riya18riya/Leetcode/tree/master/0018-4sum) |
+| [0056-merge-intervals](https://github.com/riya18riya/Leetcode/tree/master/0056-merge-intervals) |
 | [0088-merge-sorted-array](https://github.com/riya18riya/Leetcode/tree/master/0088-merge-sorted-array) |
 | [0229-majority-element-ii](https://github.com/riya18riya/Leetcode/tree/master/0229-majority-element-ii) |
 | [0451-sort-characters-by-frequency](https://github.com/riya18riya/Leetcode/tree/master/0451-sort-characters-by-frequency) |
@@ -251,4 +253,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/riya18riya/Leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
+## Quicksort
+|  |
+| ------- |
+| [0056-merge-intervals](https://github.com/riya18riya/Leetcode/tree/master/0056-merge-intervals) |
 <!---LeetCode Topics End-->
