@@ -64,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0540-single-element-in-a-sorted-array](https://github.com/riya18riya/Leetcode/tree/master/0540-single-element-in-a-sorted-array) |
 | [0560-subarray-sum-equals-k](https://github.com/riya18riya/Leetcode/tree/master/0560-subarray-sum-equals-k) |
 | [0739-daily-temperatures](https://github.com/riya18riya/Leetcode/tree/master/0739-daily-temperatures) |
+| [0867-transpose-matrix](https://github.com/riya18riya/Leetcode/tree/master/0867-transpose-matrix) |
 | [1901-find-a-peak-element-ii](https://github.com/riya18riya/Leetcode/tree/master/1901-find-a-peak-element-ii) |
 ## Hash Table
 |  |
@@ -94,11 +95,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0074-search-a-2d-matrix](https://github.com/riya18riya/Leetcode/tree/master/0074-search-a-2d-matrix) |
 | [0221-maximal-square](https://github.com/riya18riya/Leetcode/tree/master/0221-maximal-square) |
 | [0240-search-a-2d-matrix-ii](https://github.com/riya18riya/Leetcode/tree/master/0240-search-a-2d-matrix-ii) |
+| [0867-transpose-matrix](https://github.com/riya18riya/Leetcode/tree/master/0867-transpose-matrix) |
 | [1901-find-a-peak-element-ii](https://github.com/riya18riya/Leetcode/tree/master/1901-find-a-peak-element-ii) |
 ## Simulation
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/riya18riya/Leetcode/tree/master/0054-spiral-matrix) |
+| [0867-transpose-matrix](https://github.com/riya18riya/Leetcode/tree/master/0867-transpose-matrix) |
 ## Prefix Sum
 |  |
 | ------- |
