@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1903-largest-odd-number-in-string](https://github.com/riya18riya/Leetcode/tree/master/1903-largest-odd-number-in-string) |
 | [1922-count-good-numbers](https://github.com/riya18riya/Leetcode/tree/master/1922-count-good-numbers) |
 | [2235-add-two-integers](https://github.com/riya18riya/Leetcode/tree/master/2235-add-two-integers) |
+| [3024-type-of-triangle](https://github.com/riya18riya/Leetcode/tree/master/3024-type-of-triangle) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -72,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0867-transpose-matrix](https://github.com/riya18riya/Leetcode/tree/master/0867-transpose-matrix) |
 | [1572-matrix-diagonal-sum](https://github.com/riya18riya/Leetcode/tree/master/1572-matrix-diagonal-sum) |
 | [1901-find-a-peak-element-ii](https://github.com/riya18riya/Leetcode/tree/master/1901-find-a-peak-element-ii) |
+| [3024-type-of-triangle](https://github.com/riya18riya/Leetcode/tree/master/3024-type-of-triangle) |
 ## Hash Table
 |  |
 | ------- |
@@ -124,6 +126,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0229-majority-element-ii](https://github.com/riya18riya/Leetcode/tree/master/0229-majority-element-ii) |
 | [0347-top-k-frequent-elements](https://github.com/riya18riya/Leetcode/tree/master/0347-top-k-frequent-elements) |
 | [0451-sort-characters-by-frequency](https://github.com/riya18riya/Leetcode/tree/master/0451-sort-characters-by-frequency) |
+| [3024-type-of-triangle](https://github.com/riya18riya/Leetcode/tree/master/3024-type-of-triangle) |
 ## Counting
 |  |
 | ------- |
@@ -388,4 +391,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0175-combine-two-tables](https://github.com/riya18riya/Leetcode/tree/master/0175-combine-two-tables) |
 | [0182-duplicate-emails](https://github.com/riya18riya/Leetcode/tree/master/0182-duplicate-emails) |
 | [0595-big-countries](https://github.com/riya18riya/Leetcode/tree/master/0595-big-countries) |
+## Polygons
+|  |
+| ------- |
+| [3024-type-of-triangle](https://github.com/riya18riya/Leetcode/tree/master/3024-type-of-triangle) |
 <!---LeetCode Topics End-->
