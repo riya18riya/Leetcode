@@ -1,5 +1,6 @@
 class Solution {
     public boolean isPerfectSquare(int num) {
+        
         int low = 1;
         int high = num;
 
