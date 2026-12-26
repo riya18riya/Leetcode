@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1903-largest-odd-number-in-string](https://github.com/riya18riya/Leetcode/tree/master/1903-largest-odd-number-in-string) |
 | [1922-count-good-numbers](https://github.com/riya18riya/Leetcode/tree/master/1922-count-good-numbers) |
 | [2235-add-two-integers](https://github.com/riya18riya/Leetcode/tree/master/2235-add-two-integers) |
+| [2485-find-the-pivot-integer](https://github.com/riya18riya/Leetcode/tree/master/2485-find-the-pivot-integer) |
 | [3024-type-of-triangle](https://github.com/riya18riya/Leetcode/tree/master/3024-type-of-triangle) |
 ## Bit Manipulation
 |  |
@@ -121,6 +122,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0560-subarray-sum-equals-k](https://github.com/riya18riya/Leetcode/tree/master/0560-subarray-sum-equals-k) |
+| [2485-find-the-pivot-integer](https://github.com/riya18riya/Leetcode/tree/master/2485-find-the-pivot-integer) |
 ## Sorting
 |  |
 | ------- |
