@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0168-excel-sheet-column-title](https://github.com/riya18riya/Leetcode/tree/master/0168-excel-sheet-column-title) |
 | [0202-happy-number](https://github.com/riya18riya/Leetcode/tree/master/0202-happy-number) |
 | [0231-power-of-two](https://github.com/riya18riya/Leetcode/tree/master/0231-power-of-two) |
+| [0326-power-of-three](https://github.com/riya18riya/Leetcode/tree/master/0326-power-of-three) |
 | [0367-valid-perfect-square](https://github.com/riya18riya/Leetcode/tree/master/0367-valid-perfect-square) |
 | [0507-perfect-number](https://github.com/riya18riya/Leetcode/tree/master/0507-perfect-number) |
 | [0509-fibonacci-number](https://github.com/riya18riya/Leetcode/tree/master/0509-fibonacci-number) |
@@ -35,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0231-power-of-two](https://github.com/riya18riya/Leetcode/tree/master/0231-power-of-two) |
+| [0326-power-of-three](https://github.com/riya18riya/Leetcode/tree/master/0326-power-of-three) |
 | [0509-fibonacci-number](https://github.com/riya18riya/Leetcode/tree/master/0509-fibonacci-number) |
 | [1922-count-good-numbers](https://github.com/riya18riya/Leetcode/tree/master/1922-count-good-numbers) |
 ## Array
