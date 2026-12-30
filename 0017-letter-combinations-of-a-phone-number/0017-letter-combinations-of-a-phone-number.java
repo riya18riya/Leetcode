@@ -1,32 +1,37 @@
 class Solution {
     public List<String> letterCombinations(String digits) {
-        
-        List<String> list = new ArrayList<>();
 
-        if(digits.length() == 0){
-            return list;
-        }
+        List<String> ans = new ArrayList<>();
 
-        String[]  mapping = {"", "", "abc","def", "ghi", "jkl", "mno", "pqrs", "tuv", "wxyz"};
+        if (digits.length() == 0) return ans;
 
-        combination(digits, 0, "", mapping, list);
-        return list;
+        HashMap<Character, String> map = new HashMap<>();
+
+        map.put('2', "abc");
+        map.put('3', "def");
+        map.put('4', "ghi");
+        map.put('5', "jkl");
+        map.put('6', "mno");
+        map.put('7', "pqrs");
+        map.put('8', "tuv");
+        map.put('9', "wxyz");
+
+        combination(digits, 0, "", ans, map);
+
+        return ans;
     }
-    public static void combination(String digits, int index, String current, String[] mapping, List<String> list){
+
+    void combination(String digits, int index, String s, List<String> ans, HashMap<Character, String> map) {
 
         if (index == digits.length()) {
-            list.add(current);
+            ans.add(s);
             return;
         }
 
-        int number = digits.charAt(index) - '0';
-        
-        String letters = mapping[number];
+        String letters = map.get(digits.charAt(index));
 
-        for (int i = 0; i < letters.length(); i++){
-            char ch = letters.charAt(i);
-
-            combination(digits, index+1, current+ch, mapping, list);
+        for (int i = 0; i < letters.length(); i++) {
+            combination(digits, index + 1, s + letters.charAt(i), ans, map);
         }
     }
 }
