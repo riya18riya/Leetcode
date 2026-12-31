@@ -84,6 +84,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0739-daily-temperatures](https://github.com/riya18riya/Leetcode/tree/master/0739-daily-temperatures) |
 | [0819-most-common-word](https://github.com/riya18riya/Leetcode/tree/master/0819-most-common-word) |
 | [0867-transpose-matrix](https://github.com/riya18riya/Leetcode/tree/master/0867-transpose-matrix) |
+| [0896-monotonic-array](https://github.com/riya18riya/Leetcode/tree/master/0896-monotonic-array) |
 | [1572-matrix-diagonal-sum](https://github.com/riya18riya/Leetcode/tree/master/1572-matrix-diagonal-sum) |
 | [1901-find-a-peak-element-ii](https://github.com/riya18riya/Leetcode/tree/master/1901-find-a-peak-element-ii) |
 | [2348-number-of-zero-filled-subarrays](https://github.com/riya18riya/Leetcode/tree/master/2348-number-of-zero-filled-subarrays) |
